@@ -1,0 +1,68 @@
+[
+  {
+    "id": "135d50ce8f11451e8f1da9a0aabaf102.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T10:56:03.830920",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  },
+  {
+    "id": "21bbab1689004dd8b31c85b6c5d11012.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T10:42:23.174817",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  },
+  {
+    "id": "b920c8bc9b7647a98da4fb7ee2ba0174.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T10:17:51.848882",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  },
+  {
+    "id": "55a58c0dda0143d2992349a99f4d303f.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T10:10:39.373950",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  },
+  {
+    "id": "80b06cde06d3429186cd809c03272d3a.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T10:09:50.706052",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  },
+  {
+    "id": "f8fbb666ab1140e4ae5c4d12f0c82406.xlsx",
+    "name": "InsightAI_100_Student_Dataset (1).xlsx",
+    "upload_date": "2026-04-26T09:42:01.740024",
+    "rows": 100,
+    "columns": 8,
+    "size_bytes": 13142,
+    "size_mb": 0.01,
+    "file_type": "XLSX",
+    "dataset_type": "Student Performance"
+  }
+]
